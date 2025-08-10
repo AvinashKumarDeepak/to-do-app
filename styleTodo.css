@@ -134,7 +134,46 @@ ul li span:hover{
   cursor: pointer;
 }
 
+body.dark .container {
+  background: linear-gradient(135deg, #0d0d0d, #333);
 
+}
+
+body.dark .todo-app {
+  background: #df2c2c78;
+  color: white;
+  
+}
+
+body.dark .row {
+  background: #333;
+}
+
+body.dark input {
+  color: white;
+}
+
+body.dark button,
+body.dark .clear-btn {
+  background: #444;
+}
+
+body.dark ul li {
+  color: white;
+}
+
+body.dark ul li span {
+  color: white;
+}
+
+.dark-mode-toggle {
+  width: 30px;
+  height: 30px;
+  font-size: 18px; /* for the icon size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
 
  
